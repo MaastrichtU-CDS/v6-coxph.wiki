@@ -10,7 +10,11 @@ Hazards model.
 Authors
 -------
 
-B Gottardelli V Gouthamchand J Hogenboom
+-   B.  Gottardelli
+
+-   V.  Gouthamchand
+
+-   J.  Hogenboom
 
 Source code
 -----------
