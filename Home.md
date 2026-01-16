@@ -1,14 +1,11 @@
-Overview
-========
+# Overview
 
-Description
------------
+## Description
 
 This algorithm provides an implementation of the Cox Proportional
 Hazards model.
 
-Authors
--------
+## Authors
 
 -   B.  Gottardelli
 
@@ -16,7 +13,6 @@ Authors
 
 -   J.  Hogenboom
 
-Source code
------------
+## Source code
 
 <https://github.com/MaastrichtU-CDS/v6-coxph>

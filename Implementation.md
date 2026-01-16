@@ -1,11 +1,8 @@
-Implementation
-==============
+# Implementation
 
-Overview
---------
+## Overview
 
-Central
--------
+## Central
 
 The central part is responsible for the orchestration and aggregation of
 the algorithm.
@@ -21,7 +18,7 @@ The central part is responsible for the following tasks:
     the predictors) in each data station.
 -   Orchestrate iterations in the data stations to retrieve intermediate
     model parameters.
--   Pass the intermediate model parameters to the compute\_derivatives
+-   Pass the intermediate model parameters to the compute_derivatives
     function.
 -   Compute the aggregated model parameters.
 
@@ -47,8 +44,7 @@ called by the central part and is executed on the central aggregator. -
 Computes the primary and secondary derivatives needed to compute the
 maximum likelihood estimates of the model parameters.
 
-Partials
---------
+## Partials
 
 Partials are the computations that are executed on each node. The
 partials have access to the data that is stored on the node. The

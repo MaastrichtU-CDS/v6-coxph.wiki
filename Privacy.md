@@ -1,8 +1,6 @@
-Privacy
-=======
+# Privacy
 
-Guards
-------
+## Guards
 
 ### Binning
 
@@ -32,8 +30,7 @@ marked in the result. This is determined in the first partial task. This
 measure is identifiable as the \'N-threshold\' in the central and
 partial functions.
 
-Data sharing
-------------
+## Data sharing
 
 The data stations share the unique event times with the central
 aggregator, but, event times are not shared between data stations
@@ -41,8 +38,7 @@ themselves. The aggregated model parameters (coefficients) are shared
 with data stations by the central aggregator during the iteration
 process.
 
-Vulnerabilities to known attacks
---------------------------------
+## Vulnerabilities to known attacks
 
   ------------------------------------------------------------------------------
   Attack            Risk          Risk analysis

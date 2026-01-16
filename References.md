@@ -1,5 +1,4 @@
-References
-==========
+# References
 
 The Cox proportional hazards model in this algorithm is based on the
 following scientific publication:

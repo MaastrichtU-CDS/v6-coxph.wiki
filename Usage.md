@@ -1,35 +1,32 @@
-How to use
-==========
+# How to use
 
-Input arguments
----------------
+## Input arguments
 
 The input arguments for the central function consist of:
 
--   time\_col (str): The name of the column in the DataFrame that
+-   time_col (str): The name of the column in the DataFrame that
     contains the time data.
--   outcome\_col (str): The name of the column in the DataFrame that
+-   outcome_col (str): The name of the column in the DataFrame that
     contains the outcome data.
--   expl\_vars (list): A list of explanatory variables to be used in the
+-   expl_vars (list): A list of explanatory variables to be used in the
     computation.
--   organization\_ids (list): A list of organization IDs that
-    participate in the collaboration.
+-   organization_ids (list): A list of organization IDs that participate
+    in the collaboration.
 -   sensitivity (float): The sensitivity of the Cox model coefficients
     for differential privacy.
 -   epsilon (float): The desired epsilon value for differential privacy.
--   baseline\_hf (bool): A boolean flag to include the cumulative
+-   baseline_hf (bool): A boolean flag to include the cumulative
     baseline hazard function in the results.
 -   binning (bool): A boolean flag to enable binning of event times for
     added privacy.
--   bin\_type (str): The type of binning to use for event times
+-   bin_type (str): The type of binning to use for event times
     (\"Fixed\" or \"Quantile\").
--   differential\_privacy (bool): A boolean flag to enable differential
+-   differential_privacy (bool): A boolean flag to enable differential
     privacy on the aggregates.
--   privacy\_target (str): The target of the differential privacy
+-   privacy_target (str): The target of the differential privacy
     (\"predictors\" or \"aggregates\").
 
-Python client example
----------------------
+## Python client example
 
 To understand the information below, you should be familiar with the
 vantage6 framework. If you are not, please read the
@@ -37,7 +34,7 @@ vantage6 framework. If you are not, please read the
 about the [Python
 client](https://docs.vantage6.ai/en/main/user/pyclient.html).
 
-``` {.python}
+``` python
 from vantage6.client import Client
 
 server = 'http://localhost'
